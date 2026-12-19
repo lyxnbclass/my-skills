@@ -1,0 +1,13 @@
+interface:
+  display_name: technical deep dive
+  short_description: 中文八阶段详细技术教学。用户要求详细讲解、深入学习、开始下一章、源码分析、算法推导或指定八阶段时使用。适用于 AI Agent、Harness、Workflow、RAG、Java/Python
+    后端及系统设计。纯文本式简单讲解、四阶段讲解和完整技术话术由独立 technical-narrative Skill 处理；局部简答不展开完整章节。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: technical narrative
+  short_description: 中文技术总结式讲解与面试复习。用户要求纯文本式简单讲解、总体讲解、四阶段讲解、不采用八阶段或 Technical Narrative
+    时启用。直接以最终总结式讲解开篇，接详细面试话术、面试简述版、ASCII 技术链路及记忆主线；禁止另加一份完整教学正文。详细八阶段教学由独立 technical-deep-dive
+    负责，局部追问只回答当前问题。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -11,6 +11,8 @@
 | [internship-impact-story](./internship-impact-story/) | 梳理实习工作、项目背景与真实指标，提炼完整项目亮点 | `$internship-impact-story 帮我整理这段实习经历并准备简历与面试讲述` |
 | [open-source-contribution-coach](./open-source-contribution-coach/) | 筛选合适的开源项目与 Issue，协作实现、测试、提交 PR 并沉淀真实经历 | `$open-source-contribution-coach 根据我的技术栈寻找合适的开源 Issue` |
 | [algorithm-interview-solver](./algorithm-interview-solver/) | 通俗讲解算法题，先给 Java、Python 完整代码，再拆解核心思路与面试话术 | `$algorithm-interview-solver 讲解这道算法题：……` |
+| [technical-deep-dive](./technical-deep-dive/) | 中文八阶段技术深度讲解、源码分析与面试复习 | `$technical-deep-dive 详细讲解这个技术模块` |
+| [technical-narrative](./technical-narrative/) | 中文四部分技术总结、面试话术与技术链路 | `$technical-narrative 用纯文本总结这个技术模块` |
 
 ## 仓库结构
 
@@ -39,10 +41,19 @@ my-skills/
 │  │  └─ openai.yaml
 │  └─ references/
 │     └─ rubrics-and-templates.md
-└─ algorithm-interview-solver/
+├─ algorithm-interview-solver/
+│  ├─ SKILL.md
+│  └─ agents/
+│     └─ openai.yaml
+├─ technical-deep-dive/
+│  ├─ SKILL.md
+│  ├─ agents/openai.yaml
+│  └─ assets/icon.svg
+└─ technical-narrative/
    ├─ SKILL.md
-   └─ agents/
-      └─ openai.yaml
+   ├─ agents/openai.yaml
+   ├─ assets/icon.svg
+   └─ references/tool-search-example.md
 ```
 
 ## 安装
@@ -55,6 +66,8 @@ $skill-installer https://github.com/lyxnbclass/my-skills/tree/main/project-resum
 $skill-installer https://github.com/lyxnbclass/my-skills/tree/main/internship-impact-story
 $skill-installer https://github.com/lyxnbclass/my-skills/tree/main/open-source-contribution-coach
 $skill-installer https://github.com/lyxnbclass/my-skills/tree/main/algorithm-interview-solver
+$skill-installer https://github.com/lyxnbclass/my-skills/tree/main/technical-deep-dive
+$skill-installer https://github.com/lyxnbclass/my-skills/tree/main/technical-narrative
 ```
 
 也可以将 Skill 文件夹复制到个人 Skill 目录：
@@ -75,6 +88,8 @@ $project-resume-highlights 扫描当前项目并生成简历中的项目描述�
 $internship-impact-story 帮我梳理实习任务的背景、个人贡献、验证证据和面试讲述。
 $open-source-contribution-coach 根据我的技术栈、目标岗位和每周可投入时间，筛选合适的开源项目与 Issue。
 $algorithm-interview-solver 先给出 Java、Python 完整代码，再通俗讲解这道算法题和面试话术。
+$technical-deep-dive 详细讲解这个技术模块。
+$technical-narrative 用纯文本总结这个技术模块。
 ```
 
 当请求与 Skill 的 `description` 匹配时，Codex 也可以自动调用对应 Skill。
